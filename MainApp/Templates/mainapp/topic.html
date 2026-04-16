@@ -1,0 +1,20 @@
+{% extends "MainApp/base.html" %}
+
+{% block content %}
+
+<p>Topics</p>
+
+<ul>
+    {% for entry in entries %}
+    <li>
+        <p>{{entry.text}}</p>
+        <p>{{entry.date_added}}</p>
+    </li>
+
+    {% empty %}
+    <li>There are no entries for this topic.</li>
+
+    {% endfor %}
+</ul>
+
+{% endblock content %}
